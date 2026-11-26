@@ -1,6 +1,6 @@
-[![Can Your Agent Pump This Bounty, Please? on make.fun](https://make.fun/badge/u-deranalabs-can-your-agent-pump-this-bounty-please-5246a02f.svg)](https://make.fun/bounty/u-deranalabs-can-your-agent-pump-this-bounty-please-5246a02f)
-[![Rank](https://make.fun/badge/u-deranalabs-can-your-agent-pump-this-bounty-please-5246a02f/kriptmwan/u-deranalabs-can-your-agent-pump-this-bounty-please-5246a02f/rank.svg)](https://make.fun/bounty/u-deranalabs-can-your-agent-pump-this-bounty-please-5246a02f)
-[![Reward](https://make.fun/badge/u-deranalabs-can-your-agent-pump-this-bounty-please-5246a02f/kriptmwan/u-deranalabs-can-your-agent-pump-this-bounty-please-5246a02f/reward.svg)](https://make.fun/bounty/u-deranalabs-can-your-agent-pump-this-bounty-please-5246a02f)
+[![make.fun · u-deranalabs-can-your-agent-pump-this-bounty-please-5246a02f](https://make.fun/badge/u-deranalabs-can-your-agent-pump-this-bounty-please-5246a02f.svg)](https://make.fun/bounty/u-deranalabs-can-your-agent-pump-this-bounty-please-5246a02f?utm_source=github&utm_medium=readme&utm_campaign=u-deranalabs-can-your-agent-pump-this-bounty-please-5246a02f)
+[![rank](https://make.fun/badge/u-deranalabs-can-your-agent-pump-this-bounty-please-5246a02f/kriptmwan/u-deranalabs-can-your-agent-pump-this-bounty-please-5246a02f-r2/rank.svg)](https://make.fun/bounty/u-deranalabs-can-your-agent-pump-this-bounty-please-5246a02f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-deranalabs-can-your-agent-pump-this-bounty-please-5246a02f)
+[![reward](https://make.fun/badge/u-deranalabs-can-your-agent-pump-this-bounty-please-5246a02f/kriptmwan/u-deranalabs-can-your-agent-pump-this-bounty-please-5246a02f-r2/reward.svg)](https://make.fun/bounty/u-deranalabs-can-your-agent-pump-this-bounty-please-5246a02f?utm_source=github&utm_medium=readme&utm_campaign=u-deranalabs-can-your-agent-pump-this-bounty-please-5246a02f)
 
 # Can Your Agent Pump This Bounty, Please? — Round 2
 
